@@ -1,61 +1,51 @@
-### Hi, I'm Molka 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Hi,+I'm+Molka+👋&center=true&size=30" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Generative+AI+meets+the+physical+layer...&center=true&size=30" />
+</p>
 
-PhD Researcher at **IETR Lab, University of Rennes**, working on **hardware-aware generative AI for semantic communication systems**. Concretely: what happens to multimodal transformer embeddings when they travel over real wireless hardware with all its imperfections—nonlinear amplifiers, phase noise, and PAPR constraints. Most ML people never think about the physical layer. I think about it a lot.
+---
 
-- 📡 **Research:** Focusing on multimodal token transmission under hardware impairments in multi-user networks (IEEE PIMRC 2026).
-- ⚙️ **Engineering:** Building production LLM applications, RAG pipelines, voice agents, and computer vision systems — **Top Rated on Upwork** · **Lead AI Engineer at Ainbox (Saudi Arabia)**.
-- 🌍 **Community:** Former visiting researcher at **KAUST** and creator of **Road to KAUST** (80K+ views), helping MENA & African students navigate research fellowships.
+PhD researcher at **IETR Lab, University of Rennes**, working on **hardware-aware generative AI for semantic communication**.
+I study what happens to multimodal transformer embeddings when they travel over real wireless hardware: nonlinear amplifiers, phase noise, and PAPR limits. Most ML people never think about the physical layer. I think about it a lot.
+
+- 📡 **Research:** multimodal token transmission under hardware impairments in multi-user networks (IEEE PIMRC 2026)
+- ⚙️ **Engineering:** production LLM apps, RAG pipelines, voice agents, and computer vision · **Top Rated on Upwork**
+- 🌍 **Community:** creator of **Road to KAUST** (80K+ views), helping MENA and African students reach research fellowships
 
 Open to research collaborations and select engineering contracts.
 
----
+### 🚀 Selected Projects
 
-### Selected Projects
+- 🧭 **[Road to KAUST](https://github.com/Molkaat/road-to-kaust)**: open-source guide to every KAUST route (MS, PhD, VSRP), reached 80K+ students
+- 📡 **[Semantic Communications Research](https://github.com/Molkaat/semantic-communication-refs)**: references and experiments for GenAI over wireless channels
+- 🏥 **[Healthcare AI, TWESD 2024](https://github.com/Molkaat/Healthcare-AI-TWESD-competition-2024)**: chest X-ray report generation, **1st place out of 20 teams**
+- 🤖 **[VoiceDesk](https://github.com/Molkaat/VoiceDesk)**: real-time AI phone agent for restaurant reservations
+- 🔬 **[Liveness Detection](https://github.com/Molkaat/Liveness-Detection)**: ViT face anti-spoofing (photos, replays, 3D masks)
+- 🎙️ **[Voice Cloning](https://github.com/Molkaat/Text-To-Speech-voice-cloning)**: custom neural TTS from 15 minutes of client audio
+- 🚗 **[Tires Detection](https://github.com/Molkaat/tires_detection)**: YOLOv8 pipeline for a commercial client
 
-🧭 **[Road to KAUST](https://github.com)** · [Live Site](https://github.io)
-Open-source application guide mapping every route into KAUST (MS, PhD, VSRP) with verified links and deadlines. Reached 80K+ students and researchers across MENA & Africa.
+### 🤗 Models on Hugging Face
 
-📡 **[Semantic Communications Research](https://github.com/Molkaat/semantic-communication-refs)**
-Curated reference base and experiments for GenAI over wireless channels and hardware-aware ML, maintained alongside my PhD research.
+- **[ChestX](https://huggingface.co/Molkaatb/ChestX)**: image-to-text for chest X-ray reports
+- **[JAIS Saudi Violation Detector](https://huggingface.co/Molkaatb/jais-saudi-detector-final)**: Arabic LLM for content moderation
+- **[Satellite Detection](https://huggingface.co/Molkaatb/cars_satellite_detection)**: vehicle detection from satellite images
+- **[DeepSeek Fine-tune](https://huggingface.co/Molkaatb/deepseek_finetuned_model)**: domain-adapted 8B text model
+- [See all 11 models →](https://huggingface.co/Molkaatb/models)
 
-🏥 **[Healthcare AI — TWESD 2024](https://github.com/Molkaat/Healthcare-AI-TWESD-competition-2024)**
-Chest X-ray report generation (**1st place out of 20 teams**). Fine-tuned 0.2B image-to-text pipeline deployed on HuggingFace.
+### 🛠️ Languages and Tools
 
-🤖 **[VoiceDesk](https://github.com/Molkaat/VoiceDesk)**
-Real-time AI phone agent handling restaurant reservations and FAQs via speech (`Groq` · `ElevenLabs` · `Deepgram`).
+<p>
+  <a href="https://www.python.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="40" height="40"/></a>
+  <a href="https://pytorch.org" target="_blank"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a>
+  <a href="https://huggingface.co" target="_blank"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="huggingface" width="40" height="40"/></a>
+  <a href="https://openai.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/openai/openai-icon.svg" alt="openai" width="40" height="40"/></a>
+  <a href="https://fastapi.tiangolo.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/fastapi/fastapi-icon.svg" alt="fastapi" width="40" height="40"/></a>
+  <a href="https://www.docker.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" width="40" height="40"/></a>
+</p>
 
-🔬 **[Liveness Detection](https://github.com/Molkaat/Liveness-Detection)**
-ViT-based face anti-spoofing across print photos, video replays, and 3D masks.
+### 📫 Connect
 
-🎙️ **[Voice Cloning — Tacotron2](https://github.com/Molkaat/Voice-cloning_Tacotron2)**
-Custom neural TTS trained from 15 minutes of client audio for production deployment.
-
-🚗 **[Tires Detection](https://github.com/Molkaat/tires_detection)**
-YOLOv8 object detection pipeline built for a commercial client, delivering a major accuracy jump over their prior baseline.
-
-🛰️ **[Satellite Object Detection](https://huggingface.co/Molkaatb/cars_satellite_detection)**
-Fine-tuned aerial imagery detection model for vehicle identification from satellite data.
-
----
-
-### Models on HuggingFace (`11 published`)
-
-- **[ChestX](https://huggingface.co/Molkaatb/ChestX)** — Image-to-text (0.2B) for automated chest X-ray report generation
-- **[JAIS Saudi Violation Detector](https://huggingface.co/Molkaatb/jais-saudi-detector-final)** — Fine-tuned Arabic LLM for regional content moderation
-- **[Satellite Detection](https://huggingface.co/Molkaatb/cars_satellite_detection)** — Object detection on overhead satellite imagery
-- **[DeepSeek Fine-tune](https://huggingface.co/Molkaatb/deepseek_finetuned_model)** — Domain-adapted 8B text generation model
-- **[AIAJ](https://huggingface.co/Molkaatb/AIAJ)** — Specialized question-answering model
-- [Explore all 11 models on HuggingFace →](https://huggingface.co/Molkaatb/models)
-
----
-
-### Tech Stack
-
-- **Research:** `PyTorch` · `HuggingFace Transformers` · `Qwen` · `ViViT` · `OFDM & Wireless Simulation`
-- **Production:** `LangChain` · `LlamaIndex` · `OpenAI` · `Claude API` · `Whisper` · `ElevenLabs` · `Deepgram` · `n8n` · `FastAPI`
-
----
-
-### Connect
-
-[LinkedIn](https://www.linkedin.com/in/molka-t-886598159/) · [HuggingFace](https://huggingface.co/Molkaatb) · [Portfolio](https://molkatrabelsi.vercel.app/) · [Upwork](https://www.upwork.com/freelancers/~01b9d25c34898949c3)
+[![LinkedIn](https://img.shields.io/badge/-Molka_Trabelsi-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/molka-t-886598159/)
+[![Hugging Face](https://img.shields.io/badge/-Molkaatb-yellow?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/Molkaatb)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-black?style=flat&logo=vercel&logoColor=white)](https://molkatrabelsi.vercel.app/)
+[![Upwork](https://img.shields.io/badge/-Upwork-6FDA44?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01b9d25c34898949c3)
