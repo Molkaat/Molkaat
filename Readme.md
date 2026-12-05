@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?lines=Hi,+I'm+Molka+👋&center=true&size=30" />
-  <img src="https://readme-typing-svg.demolab.com/?lines=Teaching+transformers+to+survive+bad+Wi-Fi...&center=true&size=30" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Grab+a+coffee+and+stay+a+while+☕&center=true&size=30" />
 </p>
 
 ---
