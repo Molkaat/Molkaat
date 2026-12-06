@@ -22,7 +22,7 @@ I also build LLM apps, RAG pipelines and voice agents as a **Top Rated freelance
 
 ### 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/-Molka_Trabelsi-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/molka-t-886598159/)
+[![LinkedIn](https://img.shields.io/badge/-Molka_Trabelsi-blue?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/molka-trabelsi-886598159/)
 [![Hugging Face](https://img.shields.io/badge/-Molkaatb-yellow?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/Molkaatb)
 [![Portfolio](https://img.shields.io/badge/-Portfolio-black?style=flat&logo=vercel&logoColor=white)](https://molkatrabelsi.vercel.app/)
 [![Upwork](https://img.shields.io/badge/-Upwork-6FDA44?style=flat&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01b9d25c34898949c3)
